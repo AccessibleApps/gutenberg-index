@@ -17,7 +17,7 @@ import tarfile
 import urllib.request
 import xml.etree.ElementTree as ET
 
-RDF_URL = "https://gutenberg.pglaf.org/cache/epub/feeds/rdf-files.tar.bz2"
+RDF_URL = "https://mirror.cs.odu.edu/gutenberg-epub/feeds/rdf-files.tar.bz2"
 USER_AGENT = "gutenberg-index (https://github.com/accessibleapps/gutenberg-index)"
 
 RDF = "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
