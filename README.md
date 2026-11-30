@@ -3,9 +3,9 @@
 A compact, searchable index of the Project Gutenberg catalog, used by QRead's
 Project Gutenberg importer.
 
-Every Monday a GitHub Action downloads the RDF catalog dump from Project
-Gutenberg's [public mirror](https://gutenberg.pglaf.org/cache/epub/feeds/rdf-files.tar.bz2), runs
-`build_index.py`, and publishes two files to the
+Every Monday a GitHub Action downloads the Project Gutenberg RDF catalog dump
+from the [Old Dominion University mirror](https://mirror.cs.odu.edu/gutenberg-epub/feeds/rdf-files.tar.bz2),
+runs `build_index.py`, and publishes two files to the
 [`latest` release](https://github.com/accessibleapps/gutenberg-index/releases/tag/latest):
 
 - `gutenberg.sqlite.xz`: an xz-compressed SQLite database.

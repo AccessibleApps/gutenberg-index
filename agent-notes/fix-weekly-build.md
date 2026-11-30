@@ -13,10 +13,12 @@ Restore the weekly build and publication of the index used by QRead.
 
 The [November 23 run](https://github.com/AccessibleApps/gutenberg-index/actions/runs/45196431378) and [November 30 run](https://github.com/AccessibleApps/gutenberg-index/actions/runs/46450515939) failed in the catalog download. Both passed the unit tests first. The catalog URL still returns the main site's HTTP 503 maintenance page.
 
+[PR #3](https://github.com/AccessibleApps/gutenberg-index/pull/3) switched the URL to the foundation's mirror and passed CI. Its [recovery build](https://github.com/AccessibleApps/gutenberg-index/actions/runs/46480604928) was still in the build step after 11 minutes. A separate HTTPS probe received 179,952 of 126,928,584 bytes in 12 seconds.
+
 ## Decisions and why
 
-The [foundation notice](https://www.pglaf.org/) confirms the main site is being rebuilt. Use the foundation's [public RDF mirror](https://gutenberg.pglaf.org/cache/epub/feeds/) for the existing archive. The mirror serves the archive with a November 15 Last-Modified timestamp.
+The [foundation notice](https://www.pglaf.org/) confirms the main site is being rebuilt. Project Gutenberg [lists Old Dominion University as an EPUB mirror](https://www.gutenbergnews.org/2025/pg-monthly-newsletter-july-2025/). Its [RDF feed](https://mirror.cs.odu.edu/gutenberg-epub/feeds/) serves an archive with the same size, November 15 Last-Modified timestamp and ETag as the foundation mirror. The ODU endpoint delivered a 1 MiB sample in 0.67 seconds.
 
 ## Next step
 
-Switch the builder to the mirror, then verify CI and run the index build on main.
+Switch the builder to the ODU mirror, then verify both published release assets.
