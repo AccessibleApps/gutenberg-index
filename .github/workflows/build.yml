@@ -1,8 +1,7 @@
 name: Build index
 
-# Weekly rebuild from Project Gutenberg's RDF catalog dump, published to the
-# "latest" release. The dump is the catalog download Gutenberg's robot policy
-# points automated tools at; nothing else on gutenberg.org is fetched.
+# Weekly rebuild from the RDF catalog dump on Project Gutenberg's public mirror,
+# published to the "latest" release.
 on:
   schedule:
     - cron: "17 4 * * 1"
