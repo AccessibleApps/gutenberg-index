@@ -3,8 +3,8 @@
 A compact, searchable index of the Project Gutenberg catalog, used by QRead's
 Project Gutenberg importer.
 
-Every Monday a GitHub Action downloads Gutenberg's RDF catalog dump
-(`https://www.gutenberg.org/cache/epub/feeds/rdf-files.tar.bz2`), runs
+Every Monday a GitHub Action downloads the RDF catalog dump from Project
+Gutenberg's [public mirror](https://gutenberg.pglaf.org/cache/epub/feeds/rdf-files.tar.bz2), runs
 `build_index.py`, and publishes two files to the
 [`latest` release](https://github.com/accessibleapps/gutenberg-index/releases/tag/latest):
 
